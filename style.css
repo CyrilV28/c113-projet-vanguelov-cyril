@@ -286,6 +286,11 @@ main {
     font-size: 0.875rem;
 }
 
+/* Pied de page : texte collé à gauche de l'écran */
+.pied .conteneur {
+    max-width: none; /* enlève la limite de 1000px, le bloc prend toute la largeur */
+}
+
 /* Mobile-first : grands écrans (séance 11) */
 @media (min-width: 768px) {
     .logo {
