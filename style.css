@@ -1,3 +1,18 @@
+/* Polices locales (séance 7) : les fichiers sont dans le projet */
+@font-face {
+    font-family: "Bebas Neue";
+    src: url("fonts/BebasNeue-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Arimo";
+    src: url("fonts/Arimo-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
 /* Palette et polices en variables (séances 6-7) */
 :root {
     --couleur-principale: #27272A;  /* gris anthracite : fond */
@@ -8,7 +23,7 @@
     --couleur-menu: #15803D;        /* vert foncé : page en cours dans le menu (remplace ce code pour changer la couleur) */
 
     --police-titres: "Bebas Neue", sans-serif;
-    --police-texte: Arial, sans-serif;
+    --police-texte: Arimo, sans-serif;
 }
 
 /* Box model (séance 8) */
